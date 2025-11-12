@@ -6,7 +6,7 @@ import './HomePage.css';
 
 
 
-export function HomePage({cart}) {
+export function HomePage({cart, loadCart}) {
     const [products, setProducts] =  useState([]);
     
 
@@ -29,7 +29,7 @@ export function HomePage({cart}) {
             <title>Ecommerce project</title>
 
             <div className="home-page">
-                <ProductsGrid products={products}/>
+                <ProductsGrid products={products} loadCart={loadCart}/>
             </div>
         </>
     );
